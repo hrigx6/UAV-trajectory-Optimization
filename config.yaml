@@ -1,0 +1,16 @@
+# Trajectory Optimization Config
+seed: 12345  # Match assignment RNG seed
+
+# Optimization parameters
+num_knots: 25
+time_step: 0.1
+
+# Cost function weights
+weights:
+  thrust: 0.05
+  angular: 0.5
+  smoothness: 5.0
+
+# RRT parameters
+rrt_threshold: 2.5
+rrt_max_iterations: 5000
